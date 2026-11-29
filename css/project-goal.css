@@ -4,7 +4,7 @@
     max-width: 1080px;
     margin: 0 auto;
     background: #ffffff;
-    border: 1px solid #dfe7f0;
+    border: 1px solid #e0d4ff;
     border-radius: 14px;
     padding: 26px 18px 36px;
     box-sizing: border-box;
@@ -37,7 +37,7 @@
     font-weight: 800;
     letter-spacing: 0.3px;
     line-height: 1.1;
-    color: #12304f;
+    color: #03001e;
     font-family: "Segoe UI", Roboto, Arial, sans-serif;
 }
 
@@ -45,14 +45,14 @@
     margin: 7px 0 5px;
     font-size: 13.5px;
     font-weight: 600;
-    color: #12304f;
+    color: #03001e;
 }
 
 .fg-label {
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 7px;
-    color: #12304f;
+    color: #03001e;
     margin-top: 7px;
     text-transform: uppercase;
 }
@@ -69,7 +69,7 @@
     font-family: "Segoe Script", "Brush Script MT", cursive;
     font-size: 22px;
     line-height: 1.25;
-    color: #12304f;
+    color: #03001e;
 }
 
 .fg-underline {
@@ -94,7 +94,7 @@
     width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    border: 1px solid #dfe7f0;
+    border: 1px solid #e0d4ff;
     border-radius: 12px;
     background: #ffffff;
 }
@@ -109,11 +109,11 @@
 
 .fg-table th,
 .fg-table td {
-    border: 1px solid #e4ebf3;
+    border: 1px solid #e6d9ff;
 }
 
 .fg-table thead th {
-    background: #12304f;
+    background: #03001e;
     color: #ffffff;
 }
 
@@ -152,17 +152,17 @@
 }
 
 .fg-weekrow td {
-    background: #f6f9fc;
-    color: #12304f;
+    background: #f6f0ff;
+    color: #03001e;
     font-size: 11px;
     font-weight: 600;
     text-align: center;
     padding: 7px 0;
-    border-top: 1px solid #dbe4ee;
+    border-top: 1px solid #d9ccff;
 }
 
 .fg-weekrow td.fg-labels {
-    background: #12304f;
+    background: #03001e;
     border-top: 0;
     border-bottom: 0;
 }
@@ -177,10 +177,11 @@
     font-size: 13px;
     font-weight: 800;
     padding: 8px 4px;
+    color: #03001e;
 }
 
 .fg-tdact {
-    color: black;
+    color: #03001e;
     width: 230px;
     text-align: left;
     font-size: 13.5px;
@@ -189,7 +190,7 @@
 }
 
 .fg-tddur {
-    color: black;
+    color: #03001e;
     width: 82px;
     text-align: center;
     font-size: 12.5px;
@@ -208,8 +209,8 @@
     grid-template-columns: repeat(10, 1fr);
     height: 48px;
     background-image: repeating-linear-gradient(to right,
-            #e4ebf3 0,
-            #e4ebf3 1px,
+            #e6d9ff 0,
+            #e6d9ff 1px,
             transparent 1px,
             transparent calc(100% / 10));
 }
@@ -220,7 +221,7 @@
     height: 34px;
     border-radius: 5px;
     margin: 0 2px;
-    box-shadow: 0 1px 2px rgba(18, 48, 79, 0.15);
+    box-shadow: 0 1px 2px rgba(3, 0, 30, 0.15);
 }
 
 .g1 {
@@ -248,51 +249,51 @@
 }
 
 .fg-b-blue {
-    background: #4169e1;
+    background: #7300ff;
 }
 
 .fg-b-green {
-    background: #2e8b57;
+    background: #00f5ff;
 }
 
 .fg-b-orange {
-    background: #d2691e;
+    background: #ff007f;
 }
 
 .fg-b-red {
-    background: #dc143c;
+    background: #ff4d94;
 }
 
 .fg-b-purple {
-    background: #8a2be2;
+    background: #b366ff;
 }
 
 .fg-b-teal {
-    background: #008080;
+    background: #00c2cc;
 }
 
 .fg-r1 td {
-    background: #ebf8ff;
+    background: #f0e6ff;
 }
 
 .fg-r2 td {
-    background: #f0fff4;
+    background: #e6feff;
 }
 
 .fg-r3 td {
-    background: #fffaf0;
+    background: #ffe6f2;
 }
 
 .fg-r4 td {
-    background: #fff5f5;
+    background: #ffe9f0;
 }
 
 .fg-r5 td {
-    background: #faf5ff;
+    background: #f3ebff;
 }
 
 .fg-r6 td {
-    background: #e6fffa;
+    background: #e6fbfd;
 }
 
 .fg-footer {
@@ -305,7 +306,7 @@
 
 .fg-infocard {
     flex: 1 1 340px;
-    background: #f2f6fc;
+    background: #f6f0ff;
     border-radius: 12px;
     padding: 20px 22px;
     display: flex;
@@ -323,7 +324,7 @@
 .fg-dur {
     font-size: 14.5px;
     font-weight: 600;
-    color: #12304f;
+    color: #03001e;
     line-height: 1.45;
 }
 
@@ -333,7 +334,7 @@
 
 .fg-note {
     font-size: 12.5px;
-    color: #3e5a76;
+    color: #5a4a80;
     margin-top: 7px;
     line-height: 1.55;
 }
@@ -341,7 +342,7 @@
 .fg-legendcard {
     flex: 1 1 360px;
     background: #ffffff;
-    border: 1px solid #e0e8f1;
+    border: 1px solid #e4d9ff;
     border-radius: 12px;
     padding: 18px 20px;
 }
@@ -357,7 +358,7 @@
     align-items: center;
     gap: 8px;
     font-size: 12px;
-    color: #12304f;
+    color: #03001e;
     font-weight: 500;
     min-width: 0;
 }
@@ -370,27 +371,27 @@
 }
 
 .fg-dot-blue {
-    background: #4169e1;
+    background: #7300ff;
 }
 
 .fg-dot-green {
-    background: #2e8b57;
+    background: #00f5ff;
 }
 
 .fg-dot-orange {
-    background: #d2691e;
+    background: #ff007f;
 }
 
 .fg-dot-red {
-    background: #dc143c;
+    background: #ff4d94;
 }
 
 .fg-dot-purple {
-    background: #8a2be2;
+    background: #b366ff;
 }
 
 .fg-dot-teal {
-    background: #008080;
+    background: #00c2cc;
 }
 
 @media (max-width: 820px) {

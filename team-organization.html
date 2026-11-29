@@ -39,7 +39,7 @@
       font-weight: 700;
       letter-spacing: 1px;
       text-transform: uppercase;
-      color: #fff;
+      color: #ffffff;
       display: inline-block;
       padding: 5px 12px;
       border-radius: 999px;
@@ -65,24 +65,24 @@
     }
 
     .org-card.pm {
-      border-top: 4px solid #4169e1;
+      border-top: 4px solid #7300ff;
       min-width: 320px;
     }
 
     .org-card.pm .org-role {
-      background: #4169e1;
+      background: #7300ff;
     }
 
     .org-stem {
       width: 3px;
       height: 34px;
-      background: #cbd5e1;
+      background: #2e2152;
       margin: 0 auto;
     }
 
     .org-bus {
       height: 3px;
-      background: #cbd5e1;
+      background: #2e2152;
       margin: 0 auto;
       max-width: 86%;
     }
@@ -97,40 +97,48 @@
     .org-leg {
       width: 3px;
       height: 26px;
-      background: #cbd5e1;
+      background: #2e2152;
       margin: 0 auto;
     }
 
     .org-card.r1 {
-      border-top: 4px solid #2e8b57;
+      border-top: 4px solid #00f5ff;
     }
 
     .org-card.r1 .org-role {
-      background: #2e8b57;
+      background: #00f5ff;
     }
 
     .org-card.r2 {
-      border-top: 4px solid #8a2be2;
+      border-top: 4px solid #b366ff;
     }
 
     .org-card.r2 .org-role {
-      background: #8a2be2;
+      background: #b366ff;
     }
 
     .org-card.r3 {
-      border-top: 4px solid #d2691e;
+      border-top: 4px solid #ff007f;
     }
 
     .org-card.r3 .org-role {
-      background: #d2691e;
+      background: #ff007f;
     }
 
     .org-card.r4 {
-      border-top: 4px solid #dc143c;
+      border-top: 4px solid #ff4d94;
     }
 
     .org-card.r4 .org-role {
-      background: #dc143c;
+      background: #ff4d94;
+    }
+
+    /* Light phase badges need dark text for contrast */
+    .org-card.r1 .org-role,
+    .org-card.r2 .org-role,
+    .org-card.r3 .org-role,
+    .org-card.r4 .org-role {
+      color: #03001e;
     }
 
     @media (max-width: 900px) {
@@ -205,6 +213,61 @@
       top: 12px;
       color: var(--teal);
       font-weight: 700;
+    }
+
+    /* Project budget (scoped: pb-) */
+    .pb-total-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin: 0 0 24px;
+    }
+
+    .pb-total-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pb-total-card .pb-label {
+      color: var(--shade-2);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    .pb-total-card .pb-amount {
+      display: block;
+      margin-top: 6px;
+      color: var(--orange);
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .pb-total-card.pb-grand {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 1px rgba(255, 0, 127, 0.3), var(--shadow-sm);
+    }
+
+    .pb-total-card.pb-grand .pb-amount {
+      color: #ffffff;
+      font-size: 28px;
+    }
+
+    .pb-table .money {
+      white-space: nowrap;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    @media (max-width: 700px) {
+      .pb-total-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 560px) {
@@ -671,6 +734,248 @@
                 <tr>
                   <td class="num">Demo / Presentation</td>
                   <td>To show the working system to stakeholders for approval</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 6 -->
+    <section class="section section-alt" id="project-budget">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Project Budget</h2>
+          <p class="section-sub">Laboratory Exercise 5 &mdash; estimated costs for consumables, equipment, tools,
+            utilities, and subscriptions for the Food Stall Pre-Order App.</p>
+        </div>
+
+        <div class="pcp-block">
+          <h3 class="pcp-heading">1. Consumables and Materials</h3>
+          <div class="table-wrap pcp-table pb-table">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:60px;">No.</th>
+                  <th style="width:150px;">Item</th>
+                  <th>Description</th>
+                  <th style="width:90px;">Unit</th>
+                  <th style="width:90px;">Quantity</th>
+                  <th style="width:110px;">Unit Cost</th>
+                  <th>Source of Price</th>
+                  <th style="width:150px;">Total Cost</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">1</td>
+                  <td>Bond paper</td>
+                  <td>A4, 70gsm</td>
+                  <td>ream</td>
+                  <td>5</td>
+                  <td class="money">250</td>
+                  <td>Sample: National Book Store</td>
+                  <td class="money">PHP 1,250.00</td>
+                </tr>
+                <tr>
+                  <td class="num">2</td>
+                  <td>Printer ink</td>
+                  <td>Black, 65ml</td>
+                  <td>bottle</td>
+                  <td>4</td>
+                  <td class="money">380</td>
+                  <td>Sample: Shopee listing</td>
+                  <td class="money">PHP 1,520.00</td>
+                </tr>
+                <tr>
+                  <td class="num">3</td>
+                  <td>USB flash drive</td>
+                  <td>32GB</td>
+                  <td>piece</td>
+                  <td>2</td>
+                  <td class="money">350</td>
+                  <td>Sample: Lazada listing</td>
+                  <td class="money">PHP 700.00</td>
+                </tr>
+                <tr>
+                  <td class="num">4</td>
+                  <td>LAN cable</td>
+                  <td>Cat6, 10m</td>
+                  <td>piece</td>
+                  <td>3</td>
+                  <td class="money">220</td>
+                  <td>Sample: Lazada listing</td>
+                  <td class="money">PHP 660.00</td>
+                </tr>
+                <tr class="total-row">
+                  <td colspan="7">Subtotal</td>
+                  <td class="money">PHP 4,130.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="pcp-block">
+          <h3 class="pcp-heading">2. Equipment and Tools</h3>
+          <div class="table-wrap pcp-table pb-table">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:60px;">No.</th>
+                  <th style="width:170px;">Equipment / Tool</th>
+                  <th>Description / Specification</th>
+                  <th style="width:90px;">Quantity</th>
+                  <th style="width:110px;">Unit Cost</th>
+                  <th>Source of Price</th>
+                  <th style="width:150px;">Total Cost</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">1</td>
+                  <td>Laptop</td>
+                  <td>Core i5, 16GB RAM, 512GB SSD</td>
+                  <td>2</td>
+                  <td class="money">38,000</td>
+                  <td>Sample: Lazada listing</td>
+                  <td class="money">PHP 76,000.00</td>
+                </tr>
+                <tr>
+                  <td class="num">2</td>
+                  <td>Wi-Fi router</td>
+                  <td>Dual-band AC1200</td>
+                  <td>1</td>
+                  <td class="money">1,800</td>
+                  <td>Sample: Shopee listing</td>
+                  <td class="money">PHP 1,800.00</td>
+                </tr>
+                <tr>
+                  <td class="num">3</td>
+                  <td>Test smartphone</td>
+                  <td>Android, 6GB RAM</td>
+                  <td>1</td>
+                  <td class="money">8,000</td>
+                  <td>Sample: Lazada listing</td>
+                  <td class="money">PHP 8,000.00</td>
+                </tr>
+                <tr class="total-row">
+                  <td colspan="6">Subtotal</td>
+                  <td class="money">PHP 85,800.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="pcp-block">
+          <h3 class="pcp-heading">3. Utilities and Subscriptions</h3>
+          <div class="table-wrap pcp-table pb-table">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:60px;">No.</th>
+                  <th style="width:180px;">Utility / Subscription</th>
+                  <th>Description</th>
+                  <th style="width:130px;">Duration (months)</th>
+                  <th style="width:130px;">Cost per Month</th>
+                  <th>Source</th>
+                  <th style="width:150px;">Total Cost</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">1</td>
+                  <td>Internet</td>
+                  <td>Fiber 100 Mbps plan</td>
+                  <td>6</td>
+                  <td class="money">1,699</td>
+                  <td>Sample: PLDT Home website</td>
+                  <td class="money">PHP 10,194.00</td>
+                </tr>
+                <tr>
+                  <td class="num">2</td>
+                  <td>Cloud hosting</td>
+                  <td>Basic VPS</td>
+                  <td>12</td>
+                  <td class="money">500</td>
+                  <td>Sample: DigitalOcean pricing</td>
+                  <td class="money">PHP 6,000.00</td>
+                </tr>
+                <tr>
+                  <td class="num">3</td>
+                  <td>Domain name</td>
+                  <td>Annual .com registration</td>
+                  <td>1</td>
+                  <td class="money">900</td>
+                  <td>Sample: Namecheap</td>
+                  <td class="money">PHP 900.00</td>
+                </tr>
+                <tr>
+                  <td class="num">4</td>
+                  <td>Electricity</td>
+                  <td>Estimated added consumption</td>
+                  <td>6</td>
+                  <td class="money">800</td>
+                  <td>Sample: Meralco rates</td>
+                  <td class="money">PHP 4,800.00</td>
+                </tr>
+                <tr class="total-row">
+                  <td colspan="6">Subtotal</td>
+                  <td class="money">PHP 21,894.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="pcp-block">
+          <h3 class="pcp-heading">4. Total Budget Summary</h3>
+          <div class="pb-total-grid">
+            <div class="pb-total-card">
+              <span class="pb-label">Consumables and Materials</span>
+              <span class="pb-amount">PHP 4,130.00</span>
+            </div>
+            <div class="pb-total-card">
+              <span class="pb-label">Equipment and Tools</span>
+              <span class="pb-amount">PHP 85,800.00</span>
+            </div>
+            <div class="pb-total-card">
+              <span class="pb-label">Utilities and Subscriptions</span>
+              <span class="pb-amount">PHP 21,894.00</span>
+            </div>
+          </div>
+          <div class="pb-total-grid">
+            <div class="pb-total-card pb-grand">
+              <span class="pb-label">Total Budget</span>
+              <span class="pb-amount">PHP 111,824.00</span>
+            </div>
+          </div>
+          <div class="table-wrap pcp-table pb-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width:220px;">Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">Consumables and Materials</td>
+                  <td class="money">PHP 4,130.00</td>
+                </tr>
+                <tr>
+                  <td class="num">Equipment and Tools</td>
+                  <td class="money">PHP 85,800.00</td>
+                </tr>
+                <tr>
+                  <td class="num">Utilities and Subscriptions</td>
+                  <td class="money">PHP 21,894.00</td>
+                </tr>
+                <tr class="total-row">
+                  <td>Total Budget</td>
+                  <td class="money">PHP 111,824.00</td>
                 </tr>
               </tbody>
             </table>
