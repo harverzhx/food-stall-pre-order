@@ -236,13 +236,17 @@
       margin-top: 6px;
       color: var(--orange);
       font-family: var(--font-display);
-      font-size: 24px;
+      font-size: 21px;
       font-weight: 700;
+    }
+
+    .pb-total-card .pb-amount.pb-range {
+      font-size: 18px;
     }
 
     .pb-total-card.pb-grand {
       border-color: var(--teal);
-      box-shadow: 0 0 0 1px rgba(255, 0, 127, 0.3), var(--shadow-sm);
+      box-shadow: 0 0 0 1px rgba(45, 212, 191, 0.3), var(--shadow-sm);
     }
 
     .pb-total-card.pb-grand .pb-amount {
@@ -739,12 +743,109 @@
       <div class="container">
         <div class="text-center">
           <h2 class="section-title">Project Budget</h2>
-          <p class="section-sub">Laboratory Exercise 5 &mdash; estimated costs for consumables, equipment, tools,
-            utilities, and subscriptions for the Food Stall Pre-Order App.</p>
+          <p class="section-sub">Laboratory Exercise 5. Sample entries; replace with your project&rsquo;s items and
+            sources of price.</p>
         </div>
 
         <div class="pcp-block">
-          <h3 class="pcp-heading">1. Consumables and Materials</h3>
+          <h3 class="pcp-heading">1. Human Resources</h3>
+          <div class="table-wrap pcp-table pb-table">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:60px;">No.</th>
+                  <th style="width:180px;">Role / Position</th>
+                  <th style="width:100px;">No. of Staff</th>
+                  <th style="width:130px;">Monthly Rate</th>
+                  <th style="width:130px;">Daily Rate</th>
+                  <th style="width:130px;">Duration</th>
+                  <th style="width:210px;">Total Cost</th>
+                  <th style="width:130px;">Source of Rate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">1</td>
+                  <td>Project Manager</td>
+                  <td>1</td>
+                  <td class="money">&#8369;58,000.00</td>
+                  <td class="money">&#8369;2,636.00</td>
+                  <td>1 week</td>
+                  <td class="money">&#8369;13,180.00</td>
+                  <td>Jobstreet PH</td>
+                </tr>
+                <tr>
+                  <td class="num">2</td>
+                  <td>System Analyst</td>
+                  <td>1</td>
+                  <td class="money">&#8369;48,000.00</td>
+                  <td class="money">&#8369;2,182.00</td>
+                  <td>3 weeks</td>
+                  <td class="money">&#8369;32,730.00</td>
+                  <td>Jobstreet PH</td>
+                </tr>
+                <tr>
+                  <td class="num">3</td>
+                  <td>UI/UX Designer</td>
+                  <td>1</td>
+                  <td class="money">&#8369;47,000.00</td>
+                  <td class="money">&#8369;2,136.00</td>
+                  <td>2-3 weeks</td>
+                  <td class="money">&#8369;21,360.00 - &#8369;32,040.00</td>
+                  <td>Jobstreet PH</td>
+                </tr>
+                <tr>
+                  <td class="num">4</td>
+                  <td>Backend Developer</td>
+                  <td>1</td>
+                  <td class="money">&#8369;62,000.00</td>
+                  <td class="money">&#8369;2,818.00</td>
+                  <td>4-7 weeks</td>
+                  <td class="money">&#8369;56,360.00 - &#8369;98,630.00</td>
+                  <td>Jobstreet PH</td>
+                </tr>
+                <tr>
+                  <td class="num">5</td>
+                  <td>Frontend Developer</td>
+                  <td>1</td>
+                  <td class="money">&#8369;50,000.00</td>
+                  <td class="money">&#8369;2,273.00</td>
+                  <td>4-7 weeks</td>
+                  <td class="money">&#8369;45,460.00 - &#8369;79,555.00</td>
+                  <td>Jobstreet PH</td>
+                </tr>
+                <tr>
+                  <td class="num">6</td>
+                  <td>QA Tester</td>
+                  <td>1</td>
+                  <td class="money">&#8369;38,000.00</td>
+                  <td class="money">&#8369;1,727.00</td>
+                  <td>8 weeks</td>
+                  <td class="money">&#8369;69,080.00</td>
+                  <td>Jobstreet PH</td>
+                </tr>
+                <tr>
+                  <td class="num">7</td>
+                  <td>Database Administrator</td>
+                  <td>1</td>
+                  <td class="money">&#8369;53,000.00</td>
+                  <td class="money">&#8369;2,409.00</td>
+                  <td>9 weeks</td>
+                  <td class="money">&#8369;108,405.00</td>
+                  <td>Jobstreet PH</td>
+                </tr>
+                <tr class="total-row">
+                  <td colspan="6">Total Human Resources Budget</td>
+                  <td class="money">&#8369;346,575.00 - &#8369;433,620.00</td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="pcp-block">
+          <h3 class="pcp-heading">2. Consumables and Materials</h3>
           <div class="table-wrap pcp-table pb-table">
             <table>
               <thead>
@@ -753,7 +854,7 @@
                   <th style="width:150px;">Item</th>
                   <th>Description</th>
                   <th style="width:90px;">Unit</th>
-                  <th style="width:90px;">Quantity</th>
+                  <th style="width:80px;">Qty</th>
                   <th style="width:110px;">Unit Cost</th>
                   <th>Source of Price</th>
                   <th style="width:150px;">Total Cost</th>
@@ -768,7 +869,7 @@
                   <td>5</td>
                   <td class="money">250</td>
                   <td>Sample: National Book Store</td>
-                  <td class="money">PHP 1,250.00</td>
+                  <td class="money">&#8369;1,250.00</td>
                 </tr>
                 <tr>
                   <td class="num">2</td>
@@ -778,7 +879,7 @@
                   <td>4</td>
                   <td class="money">380</td>
                   <td>Sample: Shopee listing</td>
-                  <td class="money">PHP 1,520.00</td>
+                  <td class="money">&#8369;1,520.00</td>
                 </tr>
                 <tr>
                   <td class="num">3</td>
@@ -788,7 +889,7 @@
                   <td>2</td>
                   <td class="money">350</td>
                   <td>Sample: Lazada listing</td>
-                  <td class="money">PHP 700.00</td>
+                  <td class="money">&#8369;700.00</td>
                 </tr>
                 <tr>
                   <td class="num">4</td>
@@ -798,11 +899,11 @@
                   <td>3</td>
                   <td class="money">220</td>
                   <td>Sample: Lazada listing</td>
-                  <td class="money">PHP 660.00</td>
+                  <td class="money">&#8369;660.00</td>
                 </tr>
                 <tr class="total-row">
                   <td colspan="7">Subtotal</td>
-                  <td class="money">PHP 4,130.00</td>
+                  <td class="money">&#8369;4,130.00</td>
                 </tr>
               </tbody>
             </table>
@@ -810,7 +911,7 @@
         </div>
 
         <div class="pcp-block">
-          <h3 class="pcp-heading">2. Equipment and Tools</h3>
+          <h3 class="pcp-heading">3. Equipment and Tools</h3>
           <div class="table-wrap pcp-table pb-table">
             <table>
               <thead>
@@ -818,7 +919,7 @@
                   <th style="width:60px;">No.</th>
                   <th style="width:170px;">Equipment / Tool</th>
                   <th>Description / Specification</th>
-                  <th style="width:90px;">Quantity</th>
+                  <th style="width:80px;">Qty</th>
                   <th style="width:110px;">Unit Cost</th>
                   <th>Source of Price</th>
                   <th style="width:150px;">Total Cost</th>
@@ -832,7 +933,7 @@
                   <td>2</td>
                   <td class="money">38,000</td>
                   <td>Sample: Lazada listing</td>
-                  <td class="money">PHP 76,000.00</td>
+                  <td class="money">&#8369;76,000.00</td>
                 </tr>
                 <tr>
                   <td class="num">2</td>
@@ -841,7 +942,7 @@
                   <td>1</td>
                   <td class="money">1,800</td>
                   <td>Sample: Shopee listing</td>
-                  <td class="money">PHP 1,800.00</td>
+                  <td class="money">&#8369;1,800.00</td>
                 </tr>
                 <tr>
                   <td class="num">3</td>
@@ -850,11 +951,11 @@
                   <td>1</td>
                   <td class="money">8,000</td>
                   <td>Sample: Lazada listing</td>
-                  <td class="money">PHP 8,000.00</td>
+                  <td class="money">&#8369;8,000.00</td>
                 </tr>
                 <tr class="total-row">
                   <td colspan="6">Subtotal</td>
-                  <td class="money">PHP 85,800.00</td>
+                  <td class="money">&#8369;85,800.00</td>
                 </tr>
               </tbody>
             </table>
@@ -862,7 +963,7 @@
         </div>
 
         <div class="pcp-block">
-          <h3 class="pcp-heading">3. Utilities and Subscriptions</h3>
+          <h3 class="pcp-heading">4. Utilities and Subscriptions</h3>
           <div class="table-wrap pcp-table pb-table">
             <table>
               <thead>
@@ -884,7 +985,7 @@
                   <td>6</td>
                   <td class="money">1,699</td>
                   <td>Sample: PLDT Home website</td>
-                  <td class="money">PHP 10,194.00</td>
+                  <td class="money">&#8369;10,194.00</td>
                 </tr>
                 <tr>
                   <td class="num">2</td>
@@ -893,7 +994,7 @@
                   <td>12</td>
                   <td class="money">500</td>
                   <td>Sample: DigitalOcean pricing</td>
-                  <td class="money">PHP 6,000.00</td>
+                  <td class="money">&#8369;6,000.00</td>
                 </tr>
                 <tr>
                   <td class="num">3</td>
@@ -902,7 +1003,7 @@
                   <td>1</td>
                   <td class="money">900</td>
                   <td>Sample: Namecheap</td>
-                  <td class="money">PHP 900.00</td>
+                  <td class="money">&#8369;900.00</td>
                 </tr>
                 <tr>
                   <td class="num">4</td>
@@ -911,11 +1012,11 @@
                   <td>6</td>
                   <td class="money">800</td>
                   <td>Sample: Meralco rates</td>
-                  <td class="money">PHP 4,800.00</td>
+                  <td class="money">&#8369;4,800.00</td>
                 </tr>
                 <tr class="total-row">
                   <td colspan="6">Subtotal</td>
-                  <td class="money">PHP 21,894.00</td>
+                  <td class="money">&#8369;21,894.00</td>
                 </tr>
               </tbody>
             </table>
@@ -923,25 +1024,29 @@
         </div>
 
         <div class="pcp-block">
-          <h3 class="pcp-heading">4. Total Budget Summary</h3>
+          <h3 class="pcp-heading">5. Total Budget Summary</h3>
           <div class="pb-total-grid">
             <div class="pb-total-card">
+              <span class="pb-label">Human Resources</span>
+              <span class="pb-amount pb-range">&#8369;346,575.00 - &#8369;433,620.00</span>
+            </div>
+            <div class="pb-total-card">
               <span class="pb-label">Consumables and Materials</span>
-              <span class="pb-amount">PHP 4,130.00</span>
+              <span class="pb-amount">&#8369;4,130.00</span>
             </div>
             <div class="pb-total-card">
               <span class="pb-label">Equipment and Tools</span>
-              <span class="pb-amount">PHP 85,800.00</span>
+              <span class="pb-amount">&#8369;85,800.00</span>
             </div>
             <div class="pb-total-card">
               <span class="pb-label">Utilities and Subscriptions</span>
-              <span class="pb-amount">PHP 21,894.00</span>
+              <span class="pb-amount">&#8369;21,894.00</span>
             </div>
           </div>
           <div class="pb-total-grid">
             <div class="pb-total-card pb-grand">
               <span class="pb-label">Total Budget</span>
-              <span class="pb-amount">PHP 111,824.00</span>
+              <span class="pb-amount pb-range">&#8369;458,399.00 - &#8369;545,444.00</span>
             </div>
           </div>
           <div class="table-wrap pcp-table pb-table">
@@ -949,25 +1054,29 @@
               <thead>
                 <tr>
                   <th>Category</th>
-                  <th style="width:220px;">Amount</th>
+                  <th style="width:240px;">Amount</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
+                  <td class="num">Human Resources</td>
+                  <td class="money">&#8369;346,575.00 - &#8369;433,620.00</td>
+                </tr>
+                <tr>
                   <td class="num">Consumables and Materials</td>
-                  <td class="money">PHP 4,130.00</td>
+                  <td class="money">&#8369;4,130.00</td>
                 </tr>
                 <tr>
                   <td class="num">Equipment and Tools</td>
-                  <td class="money">PHP 85,800.00</td>
+                  <td class="money">&#8369;85,800.00</td>
                 </tr>
                 <tr>
                   <td class="num">Utilities and Subscriptions</td>
-                  <td class="money">PHP 21,894.00</td>
+                  <td class="money">&#8369;21,894.00</td>
                 </tr>
                 <tr class="total-row">
                   <td>Total Budget</td>
-                  <td class="money">PHP 111,824.00</td>
+                  <td class="money">&#8369;458,399.00 - &#8369;545,444.00</td>
                 </tr>
               </tbody>
             </table>
@@ -975,7 +1084,6 @@
         </div>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
